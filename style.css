@@ -1,0 +1,53 @@
+body{
+    background-color:#dfb6c0;
+    font-family:Georgia, serif;
+    color:white;
+    padding:40px;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:30px;
+    color: rgb(86, 86, 194);
+}
+
+.card{
+    width:400px;
+    margin:auto;
+    padding:25px;
+    background-color: rgb(172, 206, 218);
+    border-radius:8px;
+    border:2px solid #8f7f84;
+}
+
+.card h2{
+    color:#f5e6e6;
+    margin-bottom:15px;
+}
+.name{
+    color: black;
+}
+
+ .para{
+    font-size:18px;
+    line-height:1.6;
+    margin-bottom:20px;
+    color: black;
+}
+
+btn{
+    .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: navy;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+}
+
+btn:hover{
+    background-color:#072d6b;
+}
